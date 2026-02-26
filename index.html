@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Dream Travel - Tour Du Lịch</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>Dream Travel</h2>
+        <ul>
+            <li><a href="javascript:void(0)" onclick="switchView('home', this)">Trang chủ</a></li>
+            <li><a href="javascript:void(0)" onclick="switchView('tours', this)">Tour</a></li>
+            <li><a href="javascript:void(0)" onclick="switchView('about', this)">Giới thiệu</a></li>
+            <li><a href="javascript:void(0)" onclick="switchView('contact', this)">Liên hệ</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <div class="view active" id="view-home">
+        <section class="hero">
+            <h1>Khám phá thế giới cùng Dream Travel</h1>
+            <p>Hàng trăm tour du lịch hấp dẫn trong và ngoài nước</p>
+            <div class="hero-gallery">
+                <div class="hero-gallery-item">
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Du lịch">
+                </div>
+                <div class="hero-gallery-item">
+                    <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800" alt="Khám phá">
+                </div>
+                <div class="hero-gallery-item">
+                    <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828" alt="Trải nghiệm">
+                </div>
+                <div class="hero-gallery-item">
+                    <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4" alt="Nghỉ dưỡng">
+                </div>
+            </div>
+        </section>
+
+        <div class="section">
+            <div class="ad-banner">
+                <h2>🎉 ƯU ĐÃI ĐẶC BIỆT THÁNG NÀY 🎉</h2>
+                <p>Giảm giá lên đến</p>
+                <div class="discount">30%</div>
+                <p>Cho tất cả các tour quốc tế</p>
+                <button class="btn-book" onclick="bookTour('Ưu đãi tour quốc tế')">Đặt tour ngay</button>
+            </div>
+        </div>
+
+        <section class="promo-section">
+            <h2>🔥 Tour Khuyến Mãi Hot 🔥</h2>
+            <div class="promo-tours">
+                <div class="promo-card">
+                    <div class="promo-badge">-25%</div>
+                    <img src="https://img.freepik.com/premium-photo/pristine-white-sand-beaches-turquoise-waters-maldives-offer-luxurious-relaxing-summer-travel-background-with-overwater-bungalows-stunning-ocean-views_674594-6357.jpg?w=740" alt="Maldives">
+                    <div class="content">
+                        <h3>Tour Maldives</h3>
+                        <p>Thời gian: 6 ngày 5 đêm</p>
+                        <p class="old-price">45.000.000 VNĐ</p>
+                        <p class="new-price">33.750.000 VNĐ</p>
+                    </div>
+                </div>
+                <div class="promo-card">
+                    <div class="promo-badge">-20%</div>
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4" alt="Bali">
+                    <div class="content">
+                        <h3>Tour Bali – Indonesia</h3>
+                        <p>Thời gian: 5 ngày 4 đêm</p>
+                        <p class="old-price">18.500.000 VNĐ</p>
+                        <p class="new-price">14.800.000 VNĐ</p>
+                    </div>
+                </div>
+                <div class="promo-card">
+                    <div class="promo-badge">-15%</div>
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.DbwzX4C1fLhQwFWCwnYecwHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Bangkok">
+                    <div class="content">
+                        <h3>Tour Bangkok – Thái Lan</h3>    
+                        <p>Thời gian: 4 ngày 3 đêm</p>
+                        <p class="old-price">12.500.000 VNĐ</p>
+                        <p class="new-price">10.625.000 VNĐ</p>
+                    </div>
+                </div>
+                <div class="promo-card">
+                    <div class="promo-badge">-30%</div>
+                    <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e" alt="Tokyo">
+                    <div class="content">
+                        <h3>Tour Tokyo – Nhật Bản</h3>
+                        <p>Thời gian: 6 ngày 5 đêm</p>
+                        <p class="old-price">35.000.000 VNĐ</p>
+                        <p class="new-price">24.500.000 VNĐ</p>
+                    </div>
+                </div>
+                <div class="promo-card">
+                    <div class="promo-badge">-22%</div>
+                    <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4" alt="Singapore">
+                    <div class="content">
+                        <h3>Tour Singapore</h3>
+                        <p>Thời gian: 4 ngày 3 đêm</p>
+                        <p class="old-price">15.800.000 VNĐ</p>
+                        <p class="new-price">12.324.000 VNĐ</p>
+                    </div>
+                </div>
+                <div class="promo-card">
+                    <div class="promo-badge">-18%</div>
+                    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Đà Nẵng">
+                    <div class="content">
+                        <h3>Tour Đà Nẵng – Hội An</h3>
+                        <p>Thời gian: 3 ngày 2 đêm</p>
+                        <p class="old-price">5.500.000 VNĐ</p>
+                        <p class="new-price">4.510.000 VNĐ</p>
+                    </div>
+                </div>
+                <div class="promo-card">
+                    <div class="promo-badge">-20%</div>
+                    <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1" alt="Phú Quốc">
+                    <div class="content">
+                        <h3>Tour Phú Quốc biển xanh</h3>
+                        <p>Thời gian: 3 ngày 2 đêm</p>
+                        <p class="old-price">7.000.000 VNĐ</p>
+                        <p class="new-price">5.600.000 VNĐ</p>
+                    </div>
+                </div>
+                <div class="promo-card">
+                    <div class="promo-badge">-25%</div>
+                    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34" alt="Paris">
+                    <div class="content">
+                        <h3>Tour Paris – Pháp</h3>
+                        <p>Thời gian: 7 ngày 6 đêm</p>
+                        <p class="old-price">65.000.000 VNĐ</p>
+                        <p class="new-price">48.750.000 VNĐ</p>
+                    </div>
+                </div>
+                <div class="promo-card">
+                    <div class="promo-badge">-17%</div>
+                    <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" alt="Đà Lạt">
+                    <div class="content">
+                        <h3>Tour Đà Lạt mộng mơ</h3>
+                        <p>Thời gian: 4 ngày 3 đêm</p>
+                        <p class="old-price">6.200.000 VNĐ</p>
+                        <p class="new-price">5.146.000 VNĐ</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="image-gallery">
+            <h2>📸 Khoảnh khắc đáng nhớ từ các chuyến đi</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4" alt="Bali">
+                    <div class="overlay">
+                        <h4>Bali - Thiên đường nhiệt đới</h4>
+                        <p>Khám phá vẻ đẹp hoang sơ của đảo Bali</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1517154421773-0529f29ea451" alt="Maldives">
+                    <div class="overlay">
+                        <h4>Maldives - Biển xanh cát trắng</h4>
+                        <p>Nghỉ dưỡng tại resort sang trọng</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Đà Nẵng">
+                    <div class="overlay">
+                        <h4>Đà Nẵng - Thành phố biển xinh đẹp</h4>
+                        <p>Cầu Vàng và những điểm check-in nổi tiếng</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" alt="Đà Lạt">
+                    <div class="overlay">
+                        <h4>Đà Lạt - Thành phố ngàn hoa</h4>
+                        <p>Khí hậu mát mẻ và cảnh quan thiên nhiên</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e" alt="Tokyo">
+                    <div class="overlay">
+                        <h4>Tokyo - Thủ đô Nhật Bản</h4>
+                        <p>Văn hóa độc đáo và ẩm thực tuyệt vời</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34" alt="Paris">
+                    <div class="overlay">
+                        <h4>Paris - Kinh đô ánh sáng</h4>
+                        <p>Tháp Eiffel và những công trình kiến trúc cổ</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2" alt="Hạ Long">
+                    <div class="overlay">
+                        <h4>Vịnh Hạ Long - Di sản thế giới</h4>
+                        <p>Du thuyền khám phá vẻ đẹp kỳ vĩ</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1" alt="Phú Quốc">
+                    <div class="overlay">
+                        <h4>Phú Quốc - Đảo ngọc Việt Nam</h4>
+                        <p>Biển xanh trong vắt và resort cao cấp</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div class="view" id="view-tours">
+        <section class="section" aria-label="Danh sách tour">
+            <h2>Các tour du lịch</h2>
+            <div class="search-bar">
+                <div class="search-row">
+                    <input id="tourSearchInput" type="text" placeholder="Tìm tour theo nơi muốn đi... (VD: Đà Lạt, Phú Quốc, Tokyo)" oninput="filterTours()">
+                    <button class="btn-search" type="button" onclick="filterTours()">Tìm</button>
+                    <button class="btn-clear" type="button" onclick="clearTourSearch()">Xoá</button>
+                </div>
+                <div class="search-hint" id="tourSearchCount"></div>
+            </div>
+            <div class="tours">
+        <div class="tour-card">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Đà Nẵng">
+            <div class="content">
+                <h3>Tour Đà Nẵng – Hội An</h3>
+                <p>Thời gian: 3 ngày 2 đêm</p>
+                <p class="price">5.500.000 VNĐ</p>
+            </div>
+        </div>
+        <div class="tour-card">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" alt="Đà Lạt">
+            <div class="content">
+                <h3>Tour Đà Lạt mộng mơ</h3>
+                <p>Thời gian: 4 ngày 3 đêm</p>
+                <p class="price">6.200.000 VNĐ</p>
+            </div>
+        </div>
+        <div class="tour-card">
+            <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1" alt="Phú Quốc">
+            <div class="content">
+                <h3>Tour Phú Quốc biển xanh</h3>
+                <p>Thời gian: 3 ngày 2 đêm</p>
+                <p class="price">7.000.000 VNĐ</p>
+            </div>
+        </div>
+        <div class="tour-card">
+            <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2" alt="Hà Nội">
+            <div class="content">
+                <h3>Tour Hà Nội – Sapa</h3>
+                <p>Thời gian: 5 ngày 4 đêm</p>
+                <p class="price">8.500.000 VNĐ</p>
+            </div>
+        </div>
+        <div class="tour-card">
+            <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19" alt="Nha Trang">
+            <div class="content">
+                <h3>Tour Nha Trang – Đảo yến</h3>
+                <p>Thời gian: 4 ngày 3 đêm</p>
+                <p class="price">6.800.000 VNĐ</p>
+            </div>
+        </div>
+        <div class="tour-card">
+            <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2" alt="Hạ Long">
+            <div class="content">
+                <h3>Tour Hạ Long Bay</h3>
+                <p>Thời gian: 2 ngày 1 đêm</p>
+                <p class="price">4.200.000 VNĐ</p>
+            </div>
+        </div>
+        <div class="tour-card">
+            <img src="https://images.unsplash.com/photo-1508009603885-50cf7c579365" alt="Huế">
+            <div class="content">
+                <h3>Tour Huế – Cố đô</h3>
+                <p>Thời gian: 3 ngày 2 đêm</p>
+                <p class="price">5.900.000 VNĐ</p>
+            </div>
+        </div>
+        <div class="tour-card">
+            <img src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd" alt="Bangkok">
+            <div class="content">
+                <h3>Tour Bangkok – Thái Lan</h3>
+                <p>Thời gian: 4 ngày 3 đêm</p>
+                <p class="price">12.500.000 VNĐ</p>
+            </div>
+        </div>
+        <div class="tour-card">
+            <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4" alt="Singapore">
+            <div class="content">
+                <h3>Tour Singapore</h3>
+                <p>Thời gian: 4 ngày 3 đêm</p>
+                <p class="price">15.800.000 VNĐ</p>
+            </div>
+        </div>
+        <div class="tour-card">
+            <img src="https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9" alt="Đà Lạt">
+            <div class="content">
+                <h3>Tour Mù Cang Chải – Tây Bắc</h3>
+                <p>Thời gian: 5 ngày 4 đêm</p>
+                <p class="price">9.200.000 VNĐ</p>
+            </div>
+        </div>
+        <div class="tour-card">
+            <img src="https://images.unsplash.com/photo-1517154421773-0529f29ea451" alt="Maldives">
+            <div class="content">
+                <h3>Tour Maldives</h3>
+                <p>Thời gian: 6 ngày 5 đêm</p>
+                <p class="price">45.000.000 VNĐ</p>
+            </div>
+        </div>
+        <div class="tour-card">
+            <img src="https://i1.wp.com/www.tusktravel.com/blog/wp-content/uploads/2020/08/indonesia-tour.jpg?fit=1920%2C1200&ssl=1" alt="Bali">
+            <div class="content">
+                <h3>Tour Bali – Indonesia</h3>
+                <p>Thời gian: 5 ngày 4 đêm</p>
+                <p class="price">18.500.000 VNĐ</p>
+            </div>
+        </div>
+        <div class="tour-card">
+            <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e" alt="Tokyo">
+            <div class="content">
+                <h3>Tour Tokyo – Nhật Bản</h3>
+                <p>Thời gian: 6 ngày 5 đêm</p>
+                <p class="price">35.000.000 VNĐ</p>
+            </div>
+        </div>
+        <div class="tour-card">
+            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34" alt="Paris">
+            <div class="content">
+                <h3>Tour Paris – Pháp</h3>
+                <p>Thời gian: 7 ngày 6 đêm</p>
+                <p class="price">65.000.000 VNĐ</p>
+            </div>
+        </div>
+        <div class="tour-card">
+            <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2" alt="Mũi Né">
+            <div class="content">
+                <h3>Tour Mũi Né – Phan Thiết</h3>
+                <p>Thời gian: 3 ngày 2 đêm</p>
+                <p class="price">5.500.000 VNĐ</p>
+            </div>
+        </div>
+    </div>
+</section>
+    </div>
+
+    <div class="view" id="view-about">
+        <div class="about-section">
+            <section class="section">
+                <h2>Giới thiệu</h2>
+                <div class="about-card">
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Dream Travel" class="about-banner">
+                    <p><strong>Mục đích website</strong>: Dream Travel được tạo ra để giúp bạn tìm tour nhanh, xem chi tiết lịch trình nổi bật và đặt tour tiện lợi chỉ với vài thao tác.</p>
+                    <p><strong>Điểm khác biệt</strong>:</p>
+                    <ul style="margin: 0; padding-left: 18px;">
+                        <li>Gợi ý tour theo mùa, theo ngân sách</li>
+                        <li>Nhấn mạnh trải nghiệm văn hoá – ẩm thực – check-in</li>
+                        <li>Đặt tour nhanh, có tư vấn viên hỗ trợ</li>
+                    </ul>
+                    <div style="margin-top: 16px; background: #f8f9fa; border-radius: 12px; padding: 16px;">
+                        <h3 style="margin: 0 0 8px 0; color: #1e90ff;">Văn hoá &amp; Ẩm thực trong tour</h3>
+                        <p style="margin: 0; color: #555;">
+                            Mỗi tour đều có những nét đặc trưng riêng: trải nghiệm chợ đêm, làng nghề, món ăn bản địa (hải sản, đặc sản vùng miền), và các hoạt động giao lưu văn hoá.
+                            Khi xem chi tiết tour, bạn có thể đặt tour ngay hoặc bấm liên hệ để được tư vấn theo sở thích (ẩm thực, thiên nhiên, nghỉ dưỡng, khám phá).
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="about-card">
+                    <img src="https://images.unsplash.com/photo-1517154421773-0529f29ea451" alt="Hành trình phát triển" class="about-banner">
+                    <h3>📈 Hành trình phát triển</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-year">2020</div>
+                            <p>Thành lập Dream Travel với đội ngũ nhỏ gọn, bắt đầu với các tour trong nước.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2021</div>
+                            <p>Mở rộng dịch vụ tour quốc tế, đối tác với các công ty du lịch uy tín tại châu Á.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2022</div>
+                            <p>Đạt 10.000 khách hàng hài lòng, nhận giải thưởng "Công ty du lịch tiêu biểu".</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2023</div>
+                            <p>Ra mắt website đặt tour trực tuyến, mở rộng tour châu Âu và châu Mỹ.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2024</div>
+                            <p>Đạt 50.000+ khách hàng, nhận chứng nhận ISO 9001:2015 về chất lượng dịch vụ.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2025 - Hiện tại</div>
+                            <p>Tiếp tục phát triển, đổi mới công nghệ và mở rộng mạng lưới đối tác toàn cầu.</p>
+                        </div>
+                    </div>
+                    <div class="about-image-section">
+                        <h4 style="color: #1e90ff; margin-bottom: 15px;">Hình ảnh hoạt động của chúng tôi</h4>
+                        <div class="about-image-grid">
+                            <div class="about-image-item">
+                                <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828" alt="Hoạt động tour">
+                            </div>
+                            <div class="about-image-item">
+                                <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4" alt="Khách hàng hài lòng">
+                            </div>
+                            <div class="about-image-item">
+                                <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4" alt="Đội ngũ chuyên nghiệp">
+                            </div>
+                            <div class="about-image-item">
+                                <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d" alt="Giải thưởng">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="about-card">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4" alt="Giá trị cốt lõi" class="about-banner">
+                    <h3>💎 Giá trị cốt lõi</h3>
+                    <div class="values-grid">
+                        <div class="value-item">
+                            <h4>🎯 Chất lượng hàng đầu</h4>
+                            <p>Cam kết mang đến trải nghiệm du lịch tốt nhất với dịch vụ chuyên nghiệp và tận tâm.</p>
+                        </div>
+                        <div class="value-item">
+                            <h4>🤝 Tận tâm phục vụ</h4>
+                            <p>Đặt khách hàng làm trung tâm, luôn lắng nghe và đáp ứng mọi nhu cầu của bạn.</p>
+                        </div>
+                        <div class="value-item">
+                            <h4>✨ Đổi mới sáng tạo</h4>
+                            <p>Không ngừng cải tiến và tạo ra những tour độc đáo, hấp dẫn và đáng nhớ.</p>
+                        </div>
+                        <div class="value-item">
+                            <h4>🌍 Trách nhiệm xã hội</h4>
+                            <p>Du lịch bền vững, tôn trọng văn hóa địa phương và bảo vệ môi trường.</p>
+                        </div>
+                        <div class="value-item">
+                            <h4>💼 Minh bạch tài chính</h4>
+                            <p>Giá cả rõ ràng, không phát sinh chi phí ẩn, đảm bảo quyền lợi khách hàng.</p>
+                        </div>
+                        <div class="value-item">
+                            <h4>🚀 Tiện lợi tối đa</h4>
+                            <p>Đặt tour dễ dàng, thanh toán linh hoạt, hỗ trợ 24/7 trong suốt hành trình.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="about-card">
+                    <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2" alt="Cam kết của chúng tôi" class="about-banner">
+                    <h3>🤝 Cam kết của chúng tôi</h3>
+                    <div class="values-grid">
+                        <div class="value-item">
+                            <h4>✅ Chất lượng dịch vụ</h4>
+                            <p>Đảm bảo tour đúng như cam kết, không thay đổi lịch trình không báo trước.</p>
+                        </div>
+                        <div class="value-item">
+                            <h4>💰 Giá cả hợp lý</h4>
+                            <p>Giá tour minh bạch, không phát sinh chi phí ẩn, nhiều ưu đãi hấp dẫn.</p>
+                        </div>
+                        <div class="value-item">
+                            <h4>🛡️ An toàn tuyệt đối</h4>
+                            <p>Bảo hiểm du lịch đầy đủ, hỗ trợ khẩn cấp 24/7 trong suốt hành trình.</p>
+                        </div>
+                        <div class="value-item">
+                            <h4>📞 Hỗ trợ tận tâm</h4>
+                            <p>Đội ngũ tư vấn chuyên nghiệp, hỗ trợ trước, trong và sau chuyến đi.</p>
+                        </div>
+                        <div class="value-item">
+                            <h4>🔄 Hoàn tiền linh hoạt</h4>
+                            <p>Chính sách hủy tour rõ ràng, hoàn tiền nhanh chóng khi có thay đổi.</p>
+                        </div>
+                        <div class="value-item">
+                            <h4>⭐ Đánh giá khách hàng</h4>
+                            <p>Luôn lắng nghe phản hồi để cải thiện chất lượng dịch vụ tốt hơn.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="about-card">
+                    <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e" alt="Quy trình phục vụ" class="about-banner">
+                    <h3>⚙️ Quy trình phục vụ chuyên nghiệp</h3>
+                    <div class="process-steps">
+                        <div class="process-step">
+                            <div class="process-step-number">1</div>
+                            <h4>Tư vấn</h4>
+                            <p>Nhận yêu cầu và tư vấn tour phù hợp với nhu cầu và ngân sách của bạn.</p>
+                        </div>
+                        <div class="process-step">
+                            <div class="process-step-number">2</div>
+                            <h4>Đặt tour</h4>
+                            <p>Xác nhận thông tin, thanh toán và nhận voucher tour chi tiết.</p>
+                        </div>
+                        <div class="process-step">
+                            <div class="process-step-number">3</div>
+                            <h4>Chuẩn bị</h4>
+                            <p>Gửi thông tin chi tiết, checklist và hỗ trợ chuẩn bị hành lý.</p>
+                        </div>
+                        <div class="process-step">
+                            <div class="process-step-number">4</div>
+                            <h4>Khởi hành</h4>
+                            <p>Đón khách tại điểm hẹn, check-in và bắt đầu hành trình.</p>
+                        </div>
+                        <div class="process-step">
+                            <div class="process-step-number">5</div>
+                            <h4>Hỗ trợ</h4>
+                            <p>Hỗ trợ 24/7 trong suốt chuyến đi, giải quyết mọi vấn đề phát sinh.</p>
+                        </div>
+                        <div class="process-step">
+                            <div class="process-step-number">6</div>
+                            <h4>Hoàn thành</h4>
+                            <p>Kết thúc tour, thu thập phản hồi và hỗ trợ sau chuyến đi.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="about-card">
+                    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34" alt="Đội ngũ chuyên nghiệp" class="about-banner">
+                    <h3>👥 Đội ngũ chuyên nghiệp</h3>
+                    <div class="team-grid">
+                        <div class="team-member">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=200&fit=crop" alt="Giám đốc">
+                            <h4>Nguyễn Văn Vũ</h4>
+                            <p>Giám đốc điều hành</p>
+                            <p style="font-size: 12px; color: #999;">15 năm kinh nghiệm</p>
+                        </div>
+                        <div class="team-member">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&h=200&fit=crop" alt="Trưởng phòng">
+                            <h4>Lê Minh</h4>
+                            <p>Trưởng phòng Tour</p>
+                            <p style="font-size: 12px; color: #999;">12 năm kinh nghiệm</p>
+                        </div>
+                        <div class="team-member">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&h=200&fit=crop" alt="Tư vấn viên">
+                            <h4>Nguyễn Thị Tuyết Băng</h4>
+                            <p>Tư vấn viên cao cấp</p>
+                            <p style="font-size: 12px; color: #999;">10 năm kinh nghiệm</p>
+                        </div>
+                        <div class="team-member">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&h=200&fit=crop" alt="Hướng dẫn viên">
+                            <h4>Vương Phạm Anh Vũ</h4>
+                            <p>Hướng dẫn viên</p>
+                            <p style="font-size: 12px; color: #999;">8 năm kinh nghiệm</p>
+                        </div>
+                        <div class="team-member">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&h=200&fit=crop" alt="Chăm sóc khách hàng">
+                            <h4>Nguyễn Tá Giáp</h4>
+                            <p>Chăm sóc khách hàng</p>
+                            <p style="font-size: 12px; color: #999;">6 năm kinh nghiệm</p>
+                        </div>
+                        <div class="team-member">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200&h=200&fit=crop" alt="Marketing">
+                            <h4>Võ Thị F</h4>
+                            <p>Trưởng phòng Marketing</p>
+                            <p style="font-size: 12px; color: #999;">7 năm kinh nghiệm</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="about-card">
+                    <img src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd" alt="Giải thưởng" class="about-banner">
+                    <h3>🏆 Giấy chứng nhận và giải thưởng</h3>
+                    <div class="awards-grid">
+                        <div class="award-item">
+                            <div class="award-icon">🏅</div>
+                            <h4>ISO 9001:2015</h4>
+                            <p>Chứng nhận hệ thống quản lý chất lượng quốc tế</p>
+                        </div>
+                        <div class="award-item">
+                            <div class="award-icon">⭐</div>
+                            <h4>Giải thưởng Du lịch</h4>
+                            <p>Công ty du lịch tiêu biểu năm 2022, 2023, 2024</p>
+                        </div>
+                        <div class="award-item">
+                            <div class="award-icon">✅</div>
+                            <h4>Giấy phép Kinh doanh</h4>
+                            <p>Giấy phép lữ hành quốc tế số 01-1234/TCDL</p>
+                        </div>
+                        <div class="award-item">
+                            <div class="award-icon">🎖️</div>
+                            <h4>Giải thưởng Khách hàng</h4>
+                            <p>Top 10 công ty du lịch được yêu thích nhất</p>
+                        </div>
+                        <div class="award-item">
+                            <div class="award-icon">🌐</div>
+                            <h4>Đối tác Quốc tế</h4>
+                            <p>Thành viên của Hiệp hội Du lịch Châu Á - Thái Bình Dương</p>
+                        </div>
+                        <div class="award-item">
+                            <div class="award-icon">💯</div>
+                            <h4>Đánh giá 5 sao</h4>
+                            <p>4.8/5 điểm từ 10.000+ đánh giá khách hàng</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <div class="view" id="view-contact">
+        <section class="section">
+            <h2>Liên hệ</h2>
+            <div style="max-width: 980px; margin: 0 auto; background: white; border-radius: 12px; padding: 24px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); line-height: 1.8; color: #444;">
+                <p>Bấm nút 📞 ở góc trái để mở bảng liên hệ nhanh, hoặc dùng thông tin bên dưới:</p>
+                <p><strong>Hotline:</strong> <a href="tel:0123456789" style="color:#1e90ff; font-weight:bold; text-decoration:none;">0123 456 789</a></p>
+                <p><strong>Email:</strong> <a href="mailto:info@dreamtravel.com" style="color:#1e90ff; font-weight:bold; text-decoration:none;">info@dreamtravel.com</a></p>
+                <p><strong>Zalo:</strong> 0123 456 789</p>
+                <button class="btn-book-tour" style="max-width: 320px;" onclick="openContactTicker()">Mở liên hệ nhanh</button>
+            </div>
+        </section>
+    </div>
+</main>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>📍 Địa chỉ</h3>
+            <p>123 Đường Nguyễn Huệ, Quận 1</p>
+            <p>TP. Hồ Chí Minh, Việt Nam</p>
+        </div>
+        <div class="footer-section">
+            <h3>📞 Liên hệ</h3>
+            <p>Hotline: <a href="tel:0123456789">0123 456 789</a></p>
+            <p>Email: <a href="mailto:info@dreamtravel.com">info@dreamtravel.com</a></p>
+            <p>Zalo: 0123 456 789</p>
+        </div>
+        <div class="footer-section">
+            <h3>🕒 Giờ làm việc</h3>
+            <p>Thứ 2 - Thứ 6: 8:00 - 18:00</p>
+            <p>Thứ 7 - Chủ nhật: 9:00 - 17:00</p>
+        </div>
+        <div class="footer-section">
+            <h3>🌐 Theo dõi chúng tôi</h3>
+            <p>Facebook: <a href="#">Dream Travel</a></p>
+            <p>Instagram: <a href="#">@dreamtravel</a></p>
+            <p>TikTok: <a href="#">@dreamtravel</a></p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2026 Dream Travel. Tất cả quyền được bảo lưu.</p>
+    </div>
+</footer>
+
+<div class="contact-ticker">
+    <div class="contact-button" onclick="toggleContact()">📞</div>
+    <div class="contact-widget" id="contactWidget">
+        <h3>📞 Liên hệ với chúng tôi</h3>
+        <div class="contact-item">
+            <div class="contact-icon">📱</div>
+            <div class="contact-info">
+                <strong>Hotline</strong>
+                <a href="tel:0123456789">0123 456 789</a>
+            </div>
+        </div>
+        <div class="contact-item">
+            <div class="contact-icon">📧</div>
+            <div class="contact-info">
+                <strong>Email</strong>
+                <a href="mailto:info@dreamtravel.com">info@dreamtravel.com</a>
+            </div>
+        </div>
+        <div class="contact-item">
+            <div class="contact-icon">💬</div>
+            <div class="contact-info">
+                <strong>Zalo</strong>
+                <span>0123 456 789</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal Chi tiết Tour -->
+<div class="tour-modal" id="tourModal" onclick="closeModalOnBackdrop(event)">
+    <div class="modal-content" onclick="event.stopPropagation()">
+        <div class="modal-header">
+            <img id="modalImage" src="" alt="Tour">
+            <button class="close-btn" onclick="closeTourModal()">&times;</button>
+        </div>
+        <div class="modal-body">
+            <h2 id="modalTitle"></h2>
+            <div class="tour-info-grid">
+                <div class="info-item">
+                    <strong>⏱️ Thời gian:</strong>
+                    <span id="modalDuration"></span>
+                </div>
+                <div class="info-item">
+                    <strong>📍 Điểm khởi hành:</strong>
+                    <span id="modalDeparture"></span>
+                </div>
+                <div class="info-item">
+                    <strong>👥 Số người:</strong>
+                    <span id="modalGroupSize"></span>
+                </div>
+                <div class="info-item">
+                    <strong>⭐ Đánh giá:</strong>
+                    <span id="modalRating"></span>
+                </div>
+            </div>
+            <div class="tour-price" id="modalPrice"></div>
+            <div class="tour-description" id="modalDescription"></div>
+            <div class="tour-highlights">
+                <h3>Điểm nổi bật của tour</h3>
+                <ul id="modalHighlights"></ul>
+            </div>
+            <div class="modal-actions">
+                <button class="btn-book-tour" onclick="bookTour(currentTourTitle)">Đặt tour ngay</button>
+                <button class="btn-contact" onclick="contactTour(currentTourTitle)">Liên hệ tư vấn</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal Đặt Tour -->
+<div class="booking-modal" id="bookingModal" onclick="closeBookingOnBackdrop(event)">
+    <div class="booking-content" onclick="event.stopPropagation()">
+        <div class="booking-header">
+            <h3>🧾 Đặt tour nhanh</h3>
+            <button class="close-btn" onclick="closeBookingModal()">&times;</button>
+        </div>
+        <div class="booking-body">
+            <form id="bookingForm" onsubmit="submitBooking(event)">
+                <div class="form-group">
+                    <label>Tour bạn chọn</label>
+                    <input id="bookingTour" name="tour" type="text" readonly>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Họ và tên</label>
+                        <input name="name" type="text" placeholder="Nhập họ tên" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Số điện thoại</label>
+                        <input name="phone" type="tel" placeholder="VD: 0901234567" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Email (không bắt buộc)</label>
+                        <input name="email" type="email" placeholder="email@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label>Ngày khởi hành (dự kiến)</label>
+                        <input name="date" type="date">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Ghi chú</label>
+                    <textarea name="note" placeholder="Số người, yêu cầu đặc biệt..."></textarea>
+                </div>
+                <div class="booking-actions">
+                    <button class="btn-primary" type="submit">Gửi yêu cầu đặt tour</button>
+                    <button class="btn-secondary" type="button" onclick="contactTour(currentTourTitle)">Liên hệ tư vấn</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
